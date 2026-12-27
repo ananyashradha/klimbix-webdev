@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="hero" id="home">
+        <p class="eyebrow">WELCOME TO MY PAGE</p>
+        <h1>Ananya</h1>
+        <p>First-year B.Tech Student</p>
+        <p>I am learning HTML and CSS.</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+
+            <div class="about-text">
+                <h2>About Me</h2>
+
+                <p>
+                    Hello! I am a first-year B.Tech student.
+                    I enjoy learning how websites are made,
+                    and I am currently learning the basics
+                    of HTML and CSS.
+                </p>
+
+                <p>
+                    In my free time, I enjoy classical dance,
+                    playing guitar and reading novels.
+                </p>
+            </div>
+
+              <figure class="profile-photo">
+                <img
+                    src="https://i.pinimg.com/736x/a4/f0/51/a4f0511352de830f2bd063f91cd37338.jpg"
+                    alt="My profile photograph"
+                >
+                <figcaption>Your Photo</figcaption>
+            </figure>
+
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <ul class="skill-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>GitHub</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="contact-info">
+
+            <h2>Contact Me</h2>
+            <p>Fill in the form below to get in touch.</p>
+
+            <form class="contact-form" action="#" method="get">
+
+                <div class="form-field">
+                    <label for="name">Your Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        minlength="2"
+                        maxlength="40"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="age">Age</label>
+                    <input
+                        type="number"
+                        id="age"
+                        name="age"
+                        placeholder="Enter your age"
+                        min="13"
+                        max="100"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message"
+                        minlength="10"
+                        maxlength="500"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Ananya. Made with HTML and CSS.</p>
+    </footer>
+
+</body>
+</html>
