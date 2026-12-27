@@ -27,7 +27,7 @@ This project is a one-page personal profile website that introduces me, displays
 
 ### Finished Website
 
-![Personal Profile Website](assessment-1/Screenshot 2026-12-27 130346.png)
+[![My Personal Profile Website](Assessment-1/Screenshot%202026-12-27%20130346.png)](Assessment-1/Screenshot%202026-12-27%20130346.png)
 
 
 ## What Happens When You Enter a URL?
